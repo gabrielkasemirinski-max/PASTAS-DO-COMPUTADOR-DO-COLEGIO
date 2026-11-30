@@ -1,0 +1,13 @@
+.caixa-texto{
+    background-color: rgb(242, 238, 238);
+    height: 50px;
+    width: 50px;
+    display: block;
+    margin: 0 auto;
+    cursor: move;
+    
+}
+
+body{
+    background-color: black;
+}
